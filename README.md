@@ -1,3 +1,3 @@
 # Hi, I'm Rosie 👾🌸
 
-cs student at the University of Warwick
+2nd year cs student at the University of Warwick
