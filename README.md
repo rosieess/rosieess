@@ -1,3 +1,3 @@
-# Hi, I'm Rosie 👋
+# Hi, I'm Rosie ☺️
 
-Computer Science student at the University of Warwick
+cs student at the University of Warwick
